@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Sitio</title>
+  <style>
+    :root { --gap: 12px; }
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; line-height: 1.5; }
+    header, nav, main, aside, article, footer, section { padding: 12px; border: 1px solid #ddd; margin-bottom: var(--gap); }
+    nav a { margin-right: 8px; }
+    .label { font-weight: bold; }
+    .date { color: #666; }
+    article header { border: none; padding: 0; margin: 0 0 var(--gap) 0; }
+    blockquote { margin: 0; padding-left: 1rem; border-left: 4px solid #ddd; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mi Blog Personal</h1>
+    <nav aria-label="Navegación principal">
+      <a href="#" title="Ir al inicio">Inicio</a>
+      <a href="#" title="Ver artículos">Artículos</a>
+      <a href="#" title="Ir a la página de contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <article>
+      <header>
+        <h2>Novedades de HTML5</h2>
+        <p class="date">Publicado el <time datetime="2024-12-20">20/12/2024</time></p>
+      </header>
+
+      <p>HTML5 trae nuevas etiquetas <em>muy interesantes</em> para mejorar la web.</p>
+
+      <blockquote cite="https://www.goodreads.com/quotes/7704-books-are-a-uniquely-portable-magic">
+        “a uniquely portable magic” — <cite>Stephen King</cite>
+      </blockquote>
+
+      <p>
+        <span class="label">URL:</span>
+        <a href="https://www.example.com">Visita example.com</a>
+      </p>
+
+      <p>Visita a la <abbr title="World Health Organization">WHO</abbr> para más información.</p>
+    </article>
+  </main>
+
+  <aside aria-label="Información secundaria">
+    <section>
+      <h2>Acerca de</h2>
+      <p>Desarrollador web y escritor ocasional.</p>
+    </section>
+
+    <section>
+      <h2>Contacto</h2>
+      <address>
+        <p><span class="label">Email:</span> <a href="mailto:contacto@ejemplo.com">contacto@ejemplo.com</a></p>
+      </address>
+    </section>
+  </aside>
+
+  <footer>
+    <p>&copy; <time datetime="2025">2025</time> Mi Sitio</p>
+    <p>Hecho con <em>café</em> y paciencia.</p>
+  </footer>
+</body>
+</html>
